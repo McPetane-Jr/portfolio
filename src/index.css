@@ -31,9 +31,45 @@ body {
 .stage {
   min-height: 100vh;
   display: grid;
-  place-content: center;
-  text-align: center;
-  gap: 8px;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(900px 500px at 70% 0%, rgba(59, 130, 246, 0.18), transparent 60%),
+    var(--bg);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
 }
 
 .muted { color: var(--muted); font-family: var(--font-mono); }
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 8px var(--green);
+}
+
+/* The screen */
+.screen {
+  position: relative;
+  width: min(1100px, 100%);
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius);
+  background: var(--panel);
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 24px;
+}
+
+/* Top Nav Bar */
+.topbar {
+  display: flex;
+
+  justify-content: space-between;
+
+}
