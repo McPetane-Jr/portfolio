@@ -85,3 +85,35 @@ body {
   gap: 8px;
   color: var(--green);
 }
+
+
+/* Side rail */
+
+.rail {
+  display: grid;
+  position: absolute;
+  right: 24px;
+  top: 90px;
+  gap: 14px;
+
+}
+
+.rail-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--tile);
+  color: var(--text);
+  font-size: 1.1rem;
+  cursor:pointer;
+  transition: box-shadow 0.2s, border-color 0.2s;
+
+}
+
+.rail-btn:hover {
+
+  box-shadow: 0 0 14px rgba(77, 163, 255, 0.5);
+  border-color: var(--route);
+}
+

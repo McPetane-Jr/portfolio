@@ -1,4 +1,5 @@
 import TopBar from "./components/TopBar"
+import IconRail from "./components/IconRail"
 
 export default function App(){
 
@@ -7,6 +8,7 @@ export default function App(){
     <main className="stage">
       <section className="screen">
         <TopBar />
+        <IconRail />
 
 
 
