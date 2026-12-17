@@ -6,7 +6,7 @@ export default function App(){
     
     <main className="stage">
       <section className="screen">
-        
+        <TopBar />
 
 
 
