@@ -14,8 +14,8 @@ export default function TopBar() {
             </div>
 
             {/* eyebrow */}
-            <div className="mono">
-                <span className="dot">Open to work</span>
+            <div className="status mono">
+                <span className="dot"/>Open to work
             </div>
 
 

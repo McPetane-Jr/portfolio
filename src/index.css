@@ -48,28 +48,40 @@ body {
 .dot {
   width: 8px;
   height: 8px;
-  border-radius: 50%;
+  border-radius: 15%;
   background: var(--green);
   box-shadow: 0 0 8px var(--green);
+  
 }
 
 /* The screen */
 .screen {
   position: relative;
   width: min(1100px, 100%);
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
   border-radius: var(--radius);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 60px rgba(59, 130, 246, 0.12);
   background: var(--panel);
   overflow: hidden;
   display: grid;
   grid-template-rows: auto 1fr auto;
-  padding: 24px;
+  
 }
 
 /* Top Nav Bar */
 .topbar {
   display: flex;
-
+  padding: 18px 28px;
+  border-bottom: 1px solid var(--border);
   justify-content: space-between;
 
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--green);
 }
