@@ -1,5 +1,18 @@
+import {useEffect, useState} from "react";
+
+
 export default function TopBar() {
     
+    const [time, setTime] = useState(new Date());
+
+    useEffect(
+        () => {
+            const id = setInterval(()=>setTime(new Date()), 1000)
+            return () => clearInterval(id)
+        }
+    )
+
+    const liveTime = time.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
     return (
 
         
@@ -7,7 +20,7 @@ export default function TopBar() {
 
             {/* Time and location */}
             <div className="mono">
-            00:28 am
+            {liveTime}
             <span className="muted">
                 . Nelspruit
             </span>
