@@ -117,3 +117,50 @@ body {
   border-color: var(--route);
 }
 
+/* Tiles */
+.tiles{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  padding: 0 28px 28px;
+
+}
+
+.tile {
+  text-align: left;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: linear-gradient(160deg, var(--tile), #0F1A30);
+  color: var(--text);
+  font-family: var(--font-main);
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.tile:hover {
+  transform: translateY(-4px);
+  border-color: var(--route);
+}
+
+.tile-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.tile-head h3 {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.tile-icon {
+  color: var(--cyan);
+}
+
+.tile-stats {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.72rem;
+}
